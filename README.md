@@ -33,7 +33,7 @@ To run the MyGraph application, you need to have Java Development Kit (JDK) 11 o
 
 1.  **Clone the repository** (if you haven't already):
     ```bash
-    git clone https://github.com/your-username/MyGraph.git
+    git clone https://github.com/Silverbaq/MyGraph.git
     cd MyGraph
     ```
 2.  **Run the application** using Gradle:
